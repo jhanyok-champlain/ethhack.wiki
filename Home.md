@@ -1,1 +1,1 @@
-Welcome to the ethhack wiki!
+* [[ Tech Journal for Ethical Hacking ]]
