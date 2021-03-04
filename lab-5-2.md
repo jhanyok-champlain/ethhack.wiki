@@ -4,3 +4,7 @@ nmap using -sV to get the services we are using SMB for this lab.
 `set RHOST`\
 `run`
 
+Once capturing the version we find an exploitable part of the target and exploit this was the exploit we used to get shell access through samba. 
+
+
+
