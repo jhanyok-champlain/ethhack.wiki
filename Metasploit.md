@@ -1,5 +1,5 @@
 ## Metasploit
-https://www.kali.org/docs/tools/starting-metasploit-framework-in-kali/\
+https://www.kali.org/docs/tools/starting-metasploit-framework-in-kali/ \
 **initialize Metasploit**
 `sudo service postgresql start`\
 `ss -ant` This verifies that it is listening on port 5432\
