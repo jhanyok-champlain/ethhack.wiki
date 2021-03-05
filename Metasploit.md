@@ -7,12 +7,13 @@ https://www.kali.org/docs/tools/starting-metasploit-framework-in-kali/ \
 `msfconsole` Start 
 
 https://www.sans.org/security-resources/sec560/misc_tools_sheet_v1.pdf\\
-Below are useful WORKSPACE commands\
+** WORKSPACE commands ** \
 `workspace -a <name>` Create a workspace\
 `workspace <name>` Switch to workspace\
 `workspace Shows` current workspace\
 
 This is an db_nmap scan\
+Can use all the same nmap commands \
 `db_nmap <ip-address>`\
 
 To begin searching and using exploits\
