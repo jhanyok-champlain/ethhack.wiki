@@ -1,6 +1,6 @@
 ## Metasploit
-Here is the documentation https://www.kali.org/docs/tools/starting-metasploit-framework-in-kali/\
-Here are the first few commands to start it on a Kali Box\
+https://www.kali.org/docs/tools/starting-metasploit-framework-in-kali/\
+**initialize Metasploit**
 `sudo service postgresql start`\
 `ss -ant` This verifies that it is listening on port 5432\
 `sudo msfdb init` Initiates the creation of necessary directories/databases/configurations\
