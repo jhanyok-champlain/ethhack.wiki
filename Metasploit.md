@@ -1,10 +1,10 @@
 ## Metasploit
 https://www.kali.org/docs/tools/starting-metasploit-framework-in-kali/ \
-**initialize Metasploit**
+**initialize Metasploit**\
 `sudo service postgresql start`\
-`ss -ant` This verifies that it is listening on port 5432\
-`sudo msfdb init` Initiates the creation of necessary directories/databases/configurations\
-`msfconsole` Start Metasploit Console\
+`ss -ant` This verifies that metasploit is listening on port 5432\
+`sudo msfdb init` Initiates the database for workspaces\
+`msfconsole` Start 
 
 https://www.sans.org/security-resources/sec560/misc_tools_sheet_v1.pdf\\
 Below are useful WORKSPACE commands\
